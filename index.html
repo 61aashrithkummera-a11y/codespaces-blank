@@ -1,0 +1,45 @@
+<!-- Support AI widget -->
+<div id="support-widget" class="support-collapsed" aria-hidden="false">
+  <button id="support-toggle" aria-label="Open support chat">Support</button>
+  <div id="support-panel" class="support-panel" role="dialog" aria-modal="false" style="display:none">
+    <header class="support-header">
+      <strong>Support AI</strong>
+      <button id="support-close" aria-label="Close">✕</button>
+    </header>
+    <div id="support-messages" class="support-messages" aria-live="polite"></div>
+    <form id="support-form" class="support-form">
+      <input id="support-input" placeholder="Ask: how to play Fortnite, report issue..." autocomplete="off"/>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</div>
+<script src="support.js"></script>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arcade Vault — Play Real Games</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Arcade Vault — Real Games</h1>
+    <div class="controls">
+      <input id="search" placeholder="Search (Fortnite, Minecraft, Roblox)" />
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="pc">PC</option>
+        <option value="web">Web</option>
+        <option value="console">Console</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="list" id="games"></section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
